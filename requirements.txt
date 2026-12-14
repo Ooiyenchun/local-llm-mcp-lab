@@ -1,0 +1,6 @@
+mcp
+ddgs
+httpx
+beautifulsoup4
+openai
+python-dotenv
